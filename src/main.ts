@@ -132,6 +132,7 @@ function scrub(e:PointerEvent){
 }
 scene.onpointerdown=e=>{
   if(![0,2].includes(step)||(e.target as Element).closest('button')||!e.isPrimary)return
+  if(step===0 && (width<700||innerHeight<620) && !(e.target as Element).closest('#earth'))return
   if(step===2&&!(e.target as Element).closest('#light'))return
   dragging=true;scene.setPointerCapture(e.pointerId);scrub(e)
 }
