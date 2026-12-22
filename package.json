@@ -1,0 +1,24 @@
+{
+  "name": "seasons",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build --base=./ --outDir docs",
+    "test": "node --test tests/*.mjs",
+    "preview": "vite preview --outDir docs"
+  },
+  "dependencies": {
+    "three": "^0.188.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@fontpkg/jf-openhuninn-2-0": "^2.0.0",
+    "@types/three": "^0.188.0",
+    "@types/topojson-client": "^3.1.5",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

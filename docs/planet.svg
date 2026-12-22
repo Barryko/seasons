@@ -1,0 +1,11 @@
+<svg viewBox="0 0 64 60" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient x2=".6" y2="1" id="ball"><stop stop-color="#fff6a1"/><stop offset=".5" stop-color="#ffbf52"/><stop offset="1" stop-color="#f47741"/></linearGradient><clipPath id="clip"><circle r="19"/></clipPath></defs>
+<g transform="translate(31 31) rotate(-30)">
+<ellipse rx="32" ry="7" fill="none" stroke-width="4" stroke="#efa84f"/>
+<circle r="19" fill="url(#ball)"/>
+<g clip-path="url(#clip)" fill="none" stroke-linecap="round">
+<path d="M-20 -11 Q0 -6 20 -11 M-21 10 Q0 15 21 10" stroke="#fff196" stroke-width="4"/>
+<path d="M-20 -4 Q0 0 20 -4" stroke="#ff9841" stroke-width="3"/>
+</g><path d="M-32 0 A32 7 0 0 0 32 0" stroke="#fff4bc" stroke-width="4.2" fill="none" stroke-linecap="round"/></g>
+<path fill="#ffdb6a" d="M11 3q1 8 8 8-7 1-8 8-1-7-8-8 7 0 8-8M54 38q0 6 6 6-6 1-6 7-1-6-7-7 6 0 7-6"/><circle cx="42" cy="5" r="2.5" fill="#fff"/>
+</svg>
